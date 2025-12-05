@@ -1,6 +1,6 @@
 ﻿def get_rotations():
     rotations = []
-    with open("input.txt") as f:
+    with open("inputDayOne.txt") as f:
         for x in f:
             rotations.append(x)
     return rotations
